@@ -1,0 +1,3 @@
+Caelinus es un joven pero exitoso empresario, y es el organizador y principal inversor del Krikerton Arena. Caleinus se crió en el seno de una familia adinerada que le educaron para no tolerar el fracaso. Su vida, desde joven, estuvo dedicada a hacer todo lo que la sociedad consideraba "correcto" y a complacer a sus superiores. Durante la guerra de Krikerton, el padre de Caelinus luchó a las órdenes del comandante Yakab, pero cayó en combate. Ahora que es el dueño de la empresa de su difunto padre, vive para ser complacido.
+
+La empresa de Leach amasó una gran fortuna siendo la empresa responsable de la exportación y comercialización de los implantes de Evolution
